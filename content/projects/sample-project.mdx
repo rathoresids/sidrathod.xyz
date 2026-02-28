@@ -1,0 +1,30 @@
+---
+id: "project:sample-project"
+title: "Sample Project"
+slug: "sample-project"
+summary: "A sample project to demonstrate the portfolio template. Replace this with your own project."
+tags: ["Open Source", "Template", "Next.js"]
+tech: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel AI SDK"]
+outcomes:
+  - "Demonstrates the chat-first portfolio concept"
+  - "Supports MDX-based content management"
+  - "Includes slash commands and AI-powered Q&A"
+featured: true
+---
+
+## Overview
+
+This is a sample project included with the portfolio template. Replace this file with your own projects.
+
+## How to Add Projects
+
+1. Create a new `.mdx` file in `content/projects/`
+2. Add the required frontmatter (id, title, slug, summary, tags, tech, outcomes, featured)
+3. Write your project description in Markdown below the frontmatter
+4. Run `pnpm build:kb` to regenerate the knowledge base
+
+## Features
+
+- **MDX Support**: Write project descriptions in Markdown with component support
+- **Auto-generated KB**: The build script automatically includes project content in the LLM knowledge base
+- **Tag & Tech Badges**: Display categorization and tech stack on project cards

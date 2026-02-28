@@ -1,0 +1,24 @@
+{
+  "social": [
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/yourname",
+      "icon": "linkedin"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/yourname",
+      "icon": "github"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:hello@example.com",
+      "icon": "mail"
+    }
+  ],
+  "allowlist": [
+    "linkedin.com",
+    "github.com",
+    "hello@example.com"
+  ]
+}
