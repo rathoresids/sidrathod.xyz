@@ -13,13 +13,13 @@ export default function BlogsPage() {
   const blogs = getAllBlogs();
 
   return (
-    <div className="mx-auto max-w-4xl px-6 py-12">
+    <div className="mx-auto max-w-4xl px-6 py-12 pt-20">
       <Link
         href="/"
         className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground transition-colors mb-8"
       >
         <ArrowLeft className="h-4 w-4" />
-        Back to chat
+        Back to Home
       </Link>
 
       <h1 className="text-3xl font-bold mb-2">Blog</h1>

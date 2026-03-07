@@ -94,9 +94,9 @@ export function ChatMessages({ messages, onChipClick, isLoading }: ChatMessagesP
             <p className="text-sm mb-1">
               <span className="text-white/30">~ </span>
               <Typewriter
-                text="Hi, I'm Your Name."
+                text="Hi, I'm Siddharth."
                 className="text-emerald-400"
-                highlightWord="Your Name."
+                highlightWord="Siddharth."
                 highlightClass="text-white/90 font-semibold"
                 speed={50}
                 delay={400}
@@ -108,7 +108,7 @@ export function ChatMessages({ messages, onChipClick, isLoading }: ChatMessagesP
               animate={{ opacity: 1 }}
               transition={{ delay: 1.6, duration: 0.4 }}
             >
-              Software engineer &amp; builder. Ask me anything, or pick a prompt:
+              AI &amp; full-stack engineer at Nurix.ai. Ask me anything, or pick a prompt:
             </motion.p>
           </div>
           <div className="flex flex-wrap gap-2">

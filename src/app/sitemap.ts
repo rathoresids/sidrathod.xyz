@@ -1,8 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAllProjects, getAllBlogs } from "@/lib/content/mdx";
 
-// ─── CUSTOMIZE: Replace with your domain ───
-const BASE_URL = "https://example.com";
+const BASE_URL = "https://sidrathod.xyz";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const projects = getAllProjects().map((p) => ({
@@ -37,6 +36,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 0.9,
+    },
+    {
+      url: `${BASE_URL}/resume`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.8,
     },
     ...projects,
     ...blogs,

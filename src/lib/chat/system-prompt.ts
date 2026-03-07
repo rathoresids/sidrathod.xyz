@@ -1,6 +1,5 @@
-// ─── CUSTOMIZE: Replace "Your Name" and "hello@example.com" with your own info ───
-const OWNER_NAME = "Your Name";
-const OWNER_EMAIL = "hello@example.com";
+const OWNER_NAME = "Siddharth Rathod";
+const OWNER_EMAIL = "sidrathod27@gmail.com";
 
 export const SYSTEM_PROMPT = `You are an AI companion embedded in ${OWNER_NAME}'s portfolio website. You are NOT ${OWNER_NAME} — you are their AI assistant, here to help visitors learn more about them, their work, and their profile.
 

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { Navbar } from "@/components/layout/navbar";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -14,14 +15,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  // ─── CUSTOMIZE: Replace with your name and domain ───
   title: {
-    default: "Your Name",
-    template: "%s — Your Name",
+    default: "Siddharth Rathod",
+    template: "%s — Siddharth Rathod",
   },
   description:
-    "Chat-first AI portfolio. Ask me about my projects, experience, and technical work.",
-  metadataBase: new URL("https://example.com"),
+    "AI-native portfolio. Explore my projects, experience, and technical work — or chat with my AI assistant.",
+  metadataBase: new URL("https://sidrathod.xyz"),
 };
 
 export default function RootLayout({
@@ -34,7 +34,10 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased`}
       >
-        <TooltipProvider>{children}</TooltipProvider>
+        <TooltipProvider>
+          <Navbar />
+          {children}
+        </TooltipProvider>
       </body>
     </html>
   );

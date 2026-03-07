@@ -7,7 +7,7 @@ export function linkedinCommand(): Block[] {
       items: [
         {
           label: "Connect on LinkedIn",
-          url: "https://linkedin.com/in/yourname",
+          url: "https://linkedin.com/in/sidrathod",
           icon: "linkedin",
         },
       ],

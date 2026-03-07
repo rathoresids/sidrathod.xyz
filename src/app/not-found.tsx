@@ -12,7 +12,7 @@ export default function NotFound() {
         </p>
         <div className="flex gap-3 justify-center">
           <Button asChild>
-            <Link href="/">Go to chat</Link>
+            <Link href="/">Go Home</Link>
           </Button>
           <Button variant="outline" asChild>
             <Link href="/projects">View projects</Link>

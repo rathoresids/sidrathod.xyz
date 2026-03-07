@@ -16,8 +16,7 @@ const navLinks = [
   { href: "/projects", label: "Projects", icon: FolderGit2 },
   { href: "/blogs", label: "Blogs", icon: FileText },
   {
-    // ─── CUSTOMIZE: Replace with your LinkedIn URL ───
-    href: "https://linkedin.com/in/yourname",
+    href: "https://linkedin.com/in/sidrathod",
     label: "LinkedIn",
     icon: Linkedin,
     external: true,
@@ -33,10 +32,9 @@ export function MobileSidebar() {
         </Button>
       </SheetTrigger>
       <SheetContent side="left" className="w-64 p-6">
-        {/* ─── CUSTOMIZE: Replace with your name ─── */}
-        <SheetTitle className="text-xl font-bold">Your Name</SheetTitle>
+        <SheetTitle className="text-xl font-bold">Siddharth Rathod</SheetTitle>
         <p className="text-sm text-muted-foreground mt-1 mb-4">
-          Your Name
+          Siddharth Rathod
         </p>
 
         <Separator className="mb-4" />

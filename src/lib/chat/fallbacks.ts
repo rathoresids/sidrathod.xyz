@@ -52,7 +52,7 @@ export function providerDownFallback(): Block[] {
         { label: "Blogs", url: "/blogs" },
         {
           label: "LinkedIn",
-          url: "https://linkedin.com/in/yourname",
+          url: "https://linkedin.com/in/sidrathod",
           icon: "linkedin",
         },
       ],

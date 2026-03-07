@@ -6,8 +6,7 @@ const navLinks = [
   { href: "/projects", label: "Projects", icon: FolderGit2 },
   { href: "/blogs", label: "Blogs", icon: FileText },
   {
-    // ─── CUSTOMIZE: Replace with your LinkedIn URL ───
-    href: "https://linkedin.com/in/yourname",
+    href: "https://linkedin.com/in/sidrathod",
     label: "LinkedIn",
     icon: Linkedin,
     external: true,
@@ -19,12 +18,11 @@ export function Sidebar() {
     <aside className="hidden md:flex w-64 shrink-0 flex-col border-r border-border bg-sidebar p-6">
       <div className="mb-6">
         <Link href="/" className="group">
-          {/* ─── CUSTOMIZE: Replace with your name ─── */}
           <h1 className="text-xl font-bold text-sidebar-foreground group-hover:text-primary transition-colors">
-            Your Name
+            Siddharth Rathod
           </h1>
           <p className="text-sm text-muted-foreground mt-1">
-            Your Name — Engineer
+            Siddharth Rathod — Engineer
           </p>
         </Link>
       </div>

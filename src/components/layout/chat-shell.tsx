@@ -16,16 +16,14 @@ export function ChatShell() {
     <div className="flex flex-1 flex-col h-screen">
       {/* Header - mobile only */}
       <div className="md:hidden flex items-center justify-between border-b border-border px-4 py-3">
-        {/* ─── CUSTOMIZE: Replace with your name ─── */}
-        <h1 className="text-lg font-bold">Your Name</h1>
+        <h1 className="text-lg font-bold">Siddharth Rathod</h1>
       </div>
 
       {/* Messages area */}
       <div className="flex-1 overflow-y-auto p-4">
         <div className="mx-auto max-w-2xl flex flex-col items-center justify-center h-full gap-6">
           <div className="text-center">
-            {/* ─── CUSTOMIZE: Replace with your name ─── */}
-            <h2 className="text-2xl font-bold mb-2">Hey, I&apos;m Your Name</h2>
+            <h2 className="text-2xl font-bold mb-2">Hey, I&apos;m Siddharth</h2>
             <p className="text-muted-foreground">
               Ask me anything about my work, or try one of these:
             </p>

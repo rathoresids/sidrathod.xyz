@@ -9,7 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/"],
       },
     ],
-    // ─── CUSTOMIZE: Replace with your domain ───
-    sitemap: "https://example.com/sitemap.xml",
+    sitemap: "https://sidrathod.xyz/sitemap.xml",
   };
 }
